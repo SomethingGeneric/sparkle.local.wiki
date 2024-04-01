@@ -1,6 +1,11 @@
-Welcome to the sparkle.local wiki!
+# SYS-265-01 Final Group Project 
 
-## [[Milestone 1]] 
+[Final Project Google Doc](https://drive.google.com/file/d/1SVONZl8x5CNDu0ToLEhBTw8VIaoygdtk/view?usp=sharing)
+
+Your team is going to build a medium-sized enterprise from scratch for a client over a period of some weeks. Your team will demonstrate your integration efforts to a client manager as part of user acceptance testing in a series of milestones.  
+
+
+# [[Milestone 1]] 
 
 **Provide a link to your group GitHub repo that shows:**
 
@@ -17,14 +22,42 @@ Additionally:
 * Build **Network Diagram** with relevant details and design via [https://www.planttext.com/Links to an external site.](https://www.planttext.com/)
 [Example Network Diagram HereLinks to an external site.](https://docs.google.com/document/d/1FiZtQdYobiu89nQa9IqZQSiq7CjZgDhhoOeFY61S8ws/edit) 
    * IPs, Hostnames, OS's, Services (some servers might have 2+ services, so include them as well)
-* Quick **Video** proving:
+
+Quick **Video** proving:
    * Routing works (system to system, system to internet)
    * WKS1 and WKS2 are AD Domain joined
    * ADDS is redundant
    * Reference Network Diagram
    * All Team Members present on their GitHub repo portions referencing their features listed above
 
-### [[Milestone 2]] 
+# [[Milestone 2]] 
 
-### [[Milestone 3]]
+**Provide a link to your team's GitHub repo that shows the build documentation for each system involved as well as the RVTM that is in progress for each system.**
+
+**Provide a link to your group tech wiki that shows:**
+* Incorporates the following [GitHub features](https://github.com/features#features-project-management): [Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Issues](https://docs.github.com/en/issues), [Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels), [Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones) and [Boards](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout)
+* Build documentation for each system involved
+* Update RVTM that is in progress for each system
+* Update Network Diagram with relevant details and design via https://www.planttext.com/
+[Example Network Diagram Here](https://docs.google.com/document/d/1FiZtQdYobiu89nQa9IqZQSiq7CjZgDhhoOeFY61S8ws/edit)
+   * IPs, Hostnames, OS's, Services (some servers might have 2+ services, so include them as well)
+
+**Quick Video proving:**
+* Redundant Linux DHCP works
+* Ansible Controller and nodes are configured
+* Util is domain joined
+* MGMT02 configured
+* Reference Updated Network Diagram, different from Milestone 01
+* All Team Members present on their GitHub repo portions referencing their features listed above
+
+# [[Final]] 
+
+* Incorporating the following [GitHub features](https://github.com/features#features-project-management): [Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Issues](https://docs.github.com/en/issues), [Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels), [Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones) and [Boards](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout)
+* Docker service is deployed
+* DFS based profiles
+* Ansible Services
+* Ansible Users
+* Group Policy completed
+* Final Documentation Complete
+
 
