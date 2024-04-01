@@ -12,7 +12,3 @@ W1,W2 | Windows 10 | DHCP Client/Domain Joined .100-.150
 MGMT2 | Ubuntu | Ansible/Network ManagementPick a free IP outside of the DHCP scope
 DFS1, DFS2 | Server 2019 Core | Distributed File System that Stores Domain User Profiles & Desktop
 Util | CentOS 7 | Domain Joined172.16.1.15
-
-</div><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;"><span style="font-size:20pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requirements</span></h1></b><!--EndFragment-->
-</body>
-</html>
