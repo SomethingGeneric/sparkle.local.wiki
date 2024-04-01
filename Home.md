@@ -1,3 +1,8 @@
 Welcome to the sparkle.local wiki!
 
-Here we will put and document our milestones
+### [[Milestone 1]] 
+
+### [[Milestone 2]] 
+
+### [[Milestone 3]]
+
