@@ -5,4 +5,5 @@ LAN IP: `172.16.1.2/24`
 
 No DHCP yet (#TODO)
 
-* [[Redundant ADDS]]
+# DC01 + DC02 - Win Server 2016 (Core)
+* [[Redundant ADDS Config]]
