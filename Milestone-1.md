@@ -12,4 +12,5 @@ DNS is enabled for LAN
 
 ## Workstations
 [[W1 Milestone 1]]
+
 [[W2 Milestone 1]]
