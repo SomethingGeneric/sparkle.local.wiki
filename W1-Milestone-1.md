@@ -5,3 +5,6 @@
 ## Google.com in browser
 (proves WAN routing)
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
+
+## `ipconfig` and `tracert champlain.edu`
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/076c5af3-d10a-4240-bd71-fbd6f445bf31)
