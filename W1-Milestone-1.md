@@ -1,3 +1,7 @@
 ## pfSense Web GUI in browser
 (proves LAN routing)
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/b4b9f129-f1a9-402d-87bc-5cc414bc7d5a)
+
+## Google.com in browser
+(proves WAN routing)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
