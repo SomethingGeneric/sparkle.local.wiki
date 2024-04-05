@@ -9,3 +9,7 @@ DNS is enabled for LAN
 
 # DC01 + DC02 - Win Server 2016 (Core)
 * [[Redundant ADDS Config]]
+
+## Workstations
+[[W1 Milestone 1]]
+[[W2 Milestone 1]]
