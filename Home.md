@@ -13,6 +13,12 @@ Your team is going to build a medium-sized enterprise from scratch for a client 
 
 **Provide a link to your group GitHub repo that shows:**
 
+* Routing works (systems can talk to one another and route to the internet)
+* Domain Users are created
+* Domain Joined ws1, ws2
+* Redundant ADDS (this means that either can be down and that domain services are still
+* provided)
+
 Incorporates the following [GitHub features](https://github.com/features#features-project-management): 
 * [Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 * [Issues](https://docs.github.com/en/issues)
