@@ -15,7 +15,7 @@ Your team is going to build a medium-sized enterprise from scratch for a client 
 
 * Routing works (systems can talk to one another and route to the internet)
 * Domain Users are created
-* Domain Joined ws1, ws2
+* Domain Joined wks1, wks2
 * Redundant ADDS (this means that either can be down and that domain services are still
 * provided)
 
