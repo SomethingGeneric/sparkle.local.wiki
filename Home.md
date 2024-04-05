@@ -15,7 +15,7 @@ Your team is going to build a medium-sized enterprise from scratch for a client 
 
 * Routing works (systems can talk to one another and route to the internet)
 * Domain Users are created
-* Domain Joined wks1, wks2
+* Domain Joined W1, W2
 * Redundant ADDS (this means that either can be down and that domain services are still
 * provided)
 
@@ -35,7 +35,7 @@ Additionally:
 
 Quick **Video** proving:
    * Routing works (system to system, system to internet)
-   * WKS1 and WKS2 are AD Domain joined
+   * W1 and W2 are AD Domain joined
    * ADDS is redundant
    * Reference Network Diagram
    * All Team Members present on their GitHub repo portions referencing their features listed above
