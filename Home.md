@@ -44,6 +44,13 @@ Quick **Video** proving:
 
 **Provide a link to your team's GitHub repo that shows the build documentation for each system involved as well as the RVTM that is in progress for each system.**
 
+
+* Redundant Linux DHCP works
+* Ansible Controller and nodes are configured
+* Util is domain joined
+* MGMT02 configured
+* Documentation Updated
+
 **Provide a link to your group tech wiki that shows:**
 * Incorporates the following [GitHub features](https://github.com/features#features-project-management): [Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Issues](https://docs.github.com/en/issues), [Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels), [Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones) and [Boards](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout)
 * Build documentation for each system involved
