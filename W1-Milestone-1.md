@@ -51,3 +51,5 @@ You only need to do this once on ONE workstation, when you configure your other 
 ## `ipconfig` and `tracert champlain.edu`
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/ffea0aee-c08d-4dc3-ab6a-216855b9f01e)
+
+> proof of static IP configuration and external connectivity
