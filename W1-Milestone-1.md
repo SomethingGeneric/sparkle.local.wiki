@@ -17,13 +17,33 @@
    * W1-SPARKLE\ADMINISTRATORS 
 * Verify with `net localgroup administrators` 
 
-## pfSense Web GUI in browser
-(proves LAN routing)
+## Configure Static IP address
+
+* Ethernet
+  * Change ethernet options 
+* Ethernet 0
+  * Properties 
+  * Ipv4
+
+## Configure PfSense
+
+You only need to do this once on ONE workstation, when you configure your other workstation you do not need to do this step. 
+
+* Set hostname to `fw01-sparkle` 
+* set admin password 
+
+### pfSense Web GUI in browser
+
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/b4b9f129-f1a9-402d-87bc-5cc414bc7d5a)
 
+> (proves LAN routing)
+
+
 ## Google.com in browser
-(proves WAN routing)
+
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
+
+> (proves WAN routing)
 
 ## `ipconfig` and `tracert champlain.edu`
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/076c5af3-d10a-4240-bd71-fbd6f445bf31)
