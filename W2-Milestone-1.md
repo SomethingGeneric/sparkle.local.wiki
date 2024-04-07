@@ -32,7 +32,7 @@
 
 ### Google.com in browser
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/df7dd53a-3bbf-4536-9c4f-1fa149197966)
 
 > (proves WAN routing)
 
