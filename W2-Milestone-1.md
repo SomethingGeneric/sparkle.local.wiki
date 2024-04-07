@@ -5,6 +5,16 @@
 * System 
    * Change Computer name 
 
+## Configure Static IP address
+
+* Ethernet
+  * Change ethernet options 
+* Ethernet 0
+  * Properties 
+  * Ipv4
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/16e93492-8e37-46cf-818c-214fae360008)
+
 ## Join the `sparkle` domain
 
 * System 
@@ -28,15 +38,6 @@
    * W02-SPARKLE\ADMINISTRATORS 
 * Verify with `net localgroup administrators` 
 
-## Configure Static IP address
-
-* Ethernet
-  * Change ethernet options 
-* Ethernet 0
-  * Properties 
-  * Ipv4
-
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/16e93492-8e37-46cf-818c-214fae360008)
 
 ## Verify Connectivity 
 
