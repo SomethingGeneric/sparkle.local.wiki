@@ -25,6 +25,8 @@
   * Properties 
   * Ipv4
 
+## Verify Connectivity 
+
 ### Google.com in browser
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
