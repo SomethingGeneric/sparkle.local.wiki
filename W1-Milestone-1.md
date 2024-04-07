@@ -1,6 +1,6 @@
 ## Rename to `w1-sparkle`
 
-## Create local admin `sparkle`
+## Create local admin `sparkle-loc`
 
 ## pfSense Web GUI in browser
 (proves LAN routing)
