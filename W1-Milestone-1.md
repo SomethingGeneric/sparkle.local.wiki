@@ -1,4 +1,4 @@
-## Rename PC to `w1-sparkle`
+## Rename PC to `w01-sparkle`
 
 * Control Panel 
 * System and Security 
@@ -14,7 +14,7 @@
    * User 
    * Member of 
    * Add 
-   * W1-SPARKLE\ADMINISTRATORS 
+   * W01-SPARKLE\ADMINISTRATORS 
 * Verify with `net localgroup administrators` 
 
 ## Configure Static IP address
