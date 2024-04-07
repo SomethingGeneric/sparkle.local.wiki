@@ -5,6 +5,26 @@
 * System 
    * Change Computer name 
 
+## Configure Static IP address
+
+* Ethernet
+  * Change ethernet options 
+* Ethernet 0
+  * Properties 
+  * Ipv4
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/5b9c51c4-71e6-4e00-9e91-3f917a436615)
+
+## Join the `sparkle` domain
+
+* System 
+* Change Computer Name 
+   * switch from `workgroup` to `domain`
+
+### `whoami` 
+
+
+
 ## Create local admin `sparkle-loc`
 
 * Open `lusrmgr.msr`
@@ -16,16 +36,6 @@
    * Add 
    * W01-SPARKLE\ADMINISTRATORS 
 * Verify with `net localgroup administrators` 
-
-## Configure Static IP address
-
-* Ethernet
-  * Change ethernet options 
-* Ethernet 0
-  * Properties 
-  * Ipv4
-
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/671502e1-5339-471c-be2d-01923140988d)
 
 ## Configure PfSense
 
