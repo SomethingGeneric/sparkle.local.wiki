@@ -15,6 +15,7 @@
    * Member of 
    * Add 
    * W1-SPARKLE\ADMINISTRATORS 
+* Verify with `net localgroup administrators` 
 
 ## pfSense Web GUI in browser
 (proves LAN routing)
