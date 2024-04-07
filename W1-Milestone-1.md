@@ -25,8 +25,7 @@
   * Properties 
   * Ipv4
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/dc6a7d32-3294-4524-bad5-2f3e868f5e9f)
-
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/671502e1-5339-471c-be2d-01923140988d)
 
 ## Configure PfSense
 
