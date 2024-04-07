@@ -1,6 +1,20 @@
 ## Rename PC to `w1-sparkle`
 
+* Control Panel 
+* System and Security 
+* System 
+   * Change Computer name 
+
 ## Create local admin `sparkle-loc`
+
+* Open `lusrmgr.msr`
+   * Users 
+   * New
+* Add user to local administrator group 
+   * User 
+   * Member of 
+   * Add 
+   * W1-SPARKLE\ADMINISTRATORS 
 
 ## pfSense Web GUI in browser
 (proves LAN routing)
