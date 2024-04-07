@@ -40,6 +40,7 @@ You only need to do this once on ONE workstation, when you configure your other 
 
 > (proves LAN routing)
 
+## Verify Connectivity 
 
 ### Google.com in browser
 
