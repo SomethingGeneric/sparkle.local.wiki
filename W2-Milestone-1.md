@@ -5,6 +5,17 @@
 * System 
    * Change Computer name 
 
+## Join the `sparkle` domain
+
+* System 
+* Change Computer Name 
+   * switch from `workgroup` to `domain`
+
+### `whoami` 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/4a11e05c-3742-437f-a3c2-8c5e58ba0ab4)
+
+
 ## Create local admin `sparkle-loc`
 
 * Open `lusrmgr.msr`
@@ -25,8 +36,7 @@
   * Properties 
   * Ipv4
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/afe8abdd-b4ad-44af-bff2-4ee10fd7e949)
-
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/16e93492-8e37-46cf-818c-214fae360008)
 
 ## Verify Connectivity 
 
