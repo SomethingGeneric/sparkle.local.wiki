@@ -23,7 +23,7 @@
 
 ### `whoami` 
 
-
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/a48bea72-ffa2-41d6-8a75-2160ac5fb2c5)
 
 ## Create local admin `sparkle-loc`
 
