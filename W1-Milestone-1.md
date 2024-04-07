@@ -42,11 +42,12 @@ You only need to do this once on ONE workstation, when you configure your other 
 > (proves LAN routing)
 
 
-## Google.com in browser
+### Google.com in browser
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
 
 > (proves WAN routing)
 
 ## `ipconfig` and `tracert champlain.edu`
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/076c5af3-d10a-4240-bd71-fbd6f445bf31)
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/ffea0aee-c08d-4dc3-ab6a-216855b9f01e)
