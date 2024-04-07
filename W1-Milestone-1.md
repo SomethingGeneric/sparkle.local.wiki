@@ -1,4 +1,4 @@
-## Rename to `w1-sparkle`
+## Rename host to `w1-sparkle`
 
 ## Create local admin `sparkle-loc`
 
