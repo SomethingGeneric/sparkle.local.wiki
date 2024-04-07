@@ -1,5 +1,10 @@
 ## Rename PC to `w2-sparkle`
 
+* Control Panel 
+* System and Security 
+* System 
+   * Change Computer name 
+
 ## Create local admin `sparkle-loc`
 
 * Open `lusrmgr.msr`
