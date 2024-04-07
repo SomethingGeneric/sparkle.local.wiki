@@ -17,11 +17,22 @@
    * W2-SPARKLE\ADMINISTRATORS 
 * Verify with `net localgroup administrators` 
 
-## pfSense Web GUI in browser
-(proves LAN routing)
+## Configure Static IP address
 
-## Google.com in browser
-(proves WAN routing)
+* Ethernet
+  * Change ethernet options 
+* Ethernet 0
+  * Properties 
+  * Ipv4
 
+### Google.com in browser
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
+
+> (proves WAN routing)
 
 ## `ipconfig` and `tracert champlain.edu`
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/ffea0aee-c08d-4dc3-ab6a-216855b9f01e)
+
+> proof of static IP configuration and external connectivity
