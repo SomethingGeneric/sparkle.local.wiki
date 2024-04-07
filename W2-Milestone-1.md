@@ -36,8 +36,8 @@
 
 > (proves WAN routing)
 
-## `ipconfig` and `tracert champlain.edu`
+### `ipconfig` and `tracert champlain.edu`
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/ffea0aee-c08d-4dc3-ab6a-216855b9f01e)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/2cfc94ed-072d-4d6e-9724-4c878f408260)
 
 > proof of static IP configuration and external connectivity
