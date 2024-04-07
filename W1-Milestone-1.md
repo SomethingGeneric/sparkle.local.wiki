@@ -47,7 +47,7 @@ You only need to do this once on ONE workstation, when you configure your other 
 
 > (proves WAN routing)
 
-## `ipconfig` and `tracert champlain.edu`
+### `ipconfig` and `tracert champlain.edu`
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/0cf4adb8-7e08-4f12-9020-1bdfab78cfd0)
 
