@@ -25,6 +25,9 @@
   * Properties 
   * Ipv4
 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/dc6a7d32-3294-4524-bad5-2f3e868f5e9f)
+
+
 ## Configure PfSense
 
 You only need to do this once on ONE workstation, when you configure your other workstation you do not need to do this step. 
