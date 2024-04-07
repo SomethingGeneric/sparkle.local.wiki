@@ -44,7 +44,7 @@ You only need to do this once on ONE workstation, when you configure your other 
 
 ### Google.com in browser
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/8fce6aba-91dc-4748-a0fe-31773193fae3)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/a10a2f53-eff0-40bd-b998-e582816dc6a0)
 
 > (proves WAN routing)
 
