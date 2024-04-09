@@ -8,7 +8,7 @@ No DHCP server (that will be handled by the dedicated DHCP1 & DHCP2 VMs in later
 DNS is enabled for LAN
 
 # DC01 + DC02 - Win Server 2016 (Core)
-* [[Redundant ADDS Config]]
+[[Redundant ADDS Config]]
 
 ## Workstations
 [[W1 Milestone 1]]
