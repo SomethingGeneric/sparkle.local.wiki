@@ -84,7 +84,7 @@ Lastly on Mgmt01, I used RSAT and Server Manager to install the ADDS role onto D
 ### DNS Setup
 
 In order to manage the DNS servers on both DC01 and DC02 using Mgmt01, I first needed to...
-On Mgmt01, opened `Server Manager` <--! make this a list -->
+On Mgmt01, opened `Server Manager` <!--make this a list-->
 
 
 
