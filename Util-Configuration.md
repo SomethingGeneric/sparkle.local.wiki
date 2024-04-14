@@ -49,5 +49,6 @@ For this task, I installed and used the `realmd` command to join `util-sparkle` 
 * `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`(installs realmd)
 * `realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local` (uses realmd to join the system to the domain)
 
-(Screenshot)
-> Screenshot of a successful login to the `sparkle.local` domain using the `mike-adm` domain user account 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/88867990-c0d0-4e8c-a24a-270081e5d98d)
+
+> Screenshot of a successful login to the `sparkle.local` domain on `util-sparkle` using the `mike-adm` domain user account. 
