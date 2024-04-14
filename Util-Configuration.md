@@ -24,7 +24,7 @@
 > ^^ Screenshot of the `nmtui` command being used to change the system IP configuration.
 
 ## Test/Verify Network Connectivity
-To test the network connectivity of the `util-sparkle` system, I ran a ping to Fw01-sparkle, google.com, and google DNS (8.8.8.8) to verify that DNS was working as well as working connectivity to the internet.
+To test the network connectivity of the `util-sparkle` system, I ran a ping to Fw01-sparkle, google.com, and google DNS (8.8.8.8) to verify that DNS was working as well as working connectivity to the internet. (**Note, I also added a new DNS A and PTR record for Util-sparkle on DC01 to ensure that the system's name could be resolved by other system within the domain)
 
 (Screenshot)
 > Successful pings from Util-sparkle to Fw01-sparkle, google.com, and google DNS (8.8.8.8).
