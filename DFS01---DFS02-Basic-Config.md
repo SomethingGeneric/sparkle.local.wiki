@@ -1,6 +1,6 @@
 ## DFS01 Setup
 
-### Rename PC to `dfs01-shimmer'
+### Rename PC to `dfs01-shimmer`
 * Run `sconfig` > Select `Computer Name` > Input computer name (e.g. dfs01-shimmer) > Lastly, exit to the Main Menu and Reboot.
 
 (Screenshot)
