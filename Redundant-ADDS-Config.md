@@ -81,10 +81,48 @@ Following the reboot, I then configured DC02 to join the `sparkle.local` domain 
 
 Lastly on Mgmt01, I used RSAT and Server Manager to install the ADDS role onto DC02. After the install, I then proceeded to configure and promote DC02 as a new secondary domain controller on `sparkle.local`.
 
-### DNS Setup
+## DNS Setup
+In order to manage the DNS servers on both DC01 and DC02 using Mgmt01, I first needed to add the necessary RSAT management:
+* On Mgmt01, opened `Server Manager` > `Manage` >  and selected `Add Roles and Features`
+* In the `Add Roles and Features` Wizard Menu, I selected `Role-based or feature-based installation` and specified the installation to take place on `Mgmt01`
+* From here, I navigated to Server Features and selected the following features to be installed:
+  * `Group Policy Management` (enables Mgmt01 to edit/modify group policy settings for sparkle.local)
+  * `RSAT Tools`
+    * `AD DS and AD LDS Tools`
+    * `DNS Server Tools`
 
-In order to manage the DNS servers on both DC01 and DC02 using Mgmt01, I first needed to...
-On Mgmt01, opened `Server Manager` <!--make this a list-->
+***
+
+Next, I used Server Manager again to add DC01 and DC02 to the list of servers that can be managed by Mgmt01:
+* From `Server Manager`, I clicked `Manage` >  and selected `Add Servers`
+* I clicked `Find Now` and added both `DC01` and `DC02` to Mgmt01's list of managed servers
+* Lastly, I clicked `OK` to complete this selection.
+
+***
+
+After completing this setup, we were now able to configure the DNS servers for both DC01 and DC02:
+* In `Server Manager`, I navigated to `All Servers` and right clicked on `DC01`
+* I then opened `DNS Manager` > Navigated to `Reverse Lookup Zones` and created a new `Primary Reverse Lookup Zone` for `sparkle.local`
+* Following this, I then proceeded to update the `PTR Records` for the `A Records` stored in the DNS server's `Forward Lookup Zone`
+* I also added new `A Records` and `PTR Records` for the new systems on the team's network (ex. Fw01, w1, w2, etc).
+
+***
+
+Following this, I navigated to DC02's DNS Manager to configure its DNS Server:
+* I configured a new `Primary Zone` for DC02's DNS server (this allows DC02 to act as both a DC and a DNS server for sparkle.local)
+* Additionally, I set this new zone to replicate DNS records from DC01 which helps to ensure redundancy of the domain's DNS service
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/20d38a3d-8e71-4ed5-a7e1-7f8f789b443d)
+
+> ^^ Screenshot of DNS Manager being used on Mgmt01 to show the successful setup of DNS servers on both DC01 and DC02.
+
+Additional Note: Although both DNS servers on DC01 and DC02 will sync with one another periodically, you can used the following PowerShell commands to force a given server's DNS to sync their records:
+* `Enter-PSSession <DC01/DC02>`
+* `dnscmd /soneupdatefromds <domain_name.local>`
+
+
+
+
 
 
 
