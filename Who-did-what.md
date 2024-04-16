@@ -1,18 +1,20 @@
+| Item| Person| 
+| -------- | --------------- |
+| RTVM | Hanne
+| Videos| Hanne
+| Network Diagram | Mike
+| `DC1` | Mike
+| `DC2` | Mike
+| `DFS1` | Matt and Mike 
+| `DFS2` | Matt and Mike
+| `DHCP1` | Matt 
+| `DHCP2` | Matt
+| `Docker` | Hanne 
+| `Fw1` | Matt 
+| `mgmt1` | Mike
+| `mgmt2` | Mike and Hanne
+| `util` | Mike 
+| `w1` | Hanne 
+| `w2` | Hanne
 
-### RTVM - Hanne 
-### Videos - Hanne
-### Network Diagram - Mike 
-### Dc1 - Mike 
-### Dc2 - Mike
-### Dfs - Matt/Mike
-### Dfs - Matt/Mike
-### Dhcp1 - Matt
-### Dhcp2 - Matt
-### Docker - 
-### Fw1 - Matt 
-### Mgmt01 - Mike
-### Mgmt02 - Hanne
-### Util - Mike
-### w1 - Hanne
-### W2 - Hanne
 
