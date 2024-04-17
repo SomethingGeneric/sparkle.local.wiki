@@ -5,6 +5,8 @@
 
 [[Mgmt02-sparkle configuration]]
 
+[[Make deployer accounts]]
+
 [[Configure Ansible Controller and Nodes]]
 
 
