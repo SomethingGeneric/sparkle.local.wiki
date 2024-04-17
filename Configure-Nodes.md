@@ -22,6 +22,18 @@
 
 ### Install OpenSSH
 
+* check to see if the server is install with: 
+    * `Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'`
+
+* If **NotPresent** install it with: 
+    * `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+* **Start** the server with: 
+   * `Start-Service sshd`
+   * `Set-Service -Name sshd -StartupType 'Automatic'`
+
+> _you might find that installing it this way does not work. If that is the case, then follow the steps below this as another way of installation_
+
+
 * **Download** OpenSSH-Win64 zip on each machine at (https://github.com/PowerShell/Win32-OpenSSH/releases)
 * Follow these commands **regular** powershell
 
