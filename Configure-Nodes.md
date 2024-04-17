@@ -20,5 +20,29 @@
 * Go to Windows Update
 * Change from **disabled** to **Automatic**
 
+### Install OpenSSH
+
+* **Download** OpenSSH-Win64 zip on each machine at (https://github.com/PowerShell/Win32-OpenSSH/releases)
+* Follow these commands **regular** powershell
+
+````
+Unblock-File .\Downloads\OpenSSH-Win64.zip
+Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .
+
+# don't forget the period at the end of the command above!!!
+
+Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'
+&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX
+````
+
+* Follow these commands in **administrative** powershell
+
+````
+C:\OpenSSH-Win64\install-sshd.ps1
+&sc.exe config sshd start= auto
+&sc.exe config ssh-agent start=auto
+&sc.exe start sshd
+````
+
 
 
