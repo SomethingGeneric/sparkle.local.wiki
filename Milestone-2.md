@@ -4,6 +4,8 @@
 
 [[dhcp2-dazzle configuration]]
 
+[[DHCPD Configuration]]
+
 ## Ansible Configuration
 
 [[Mgmt02-sparkle configuration]]
