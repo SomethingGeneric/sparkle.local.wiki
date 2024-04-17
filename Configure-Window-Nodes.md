@@ -74,6 +74,8 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 
 * Reboot with `shutdown /t 0 /r`
 
+*** 
+
 ### **`DC1 and DC2`**
 
 ### Start Windows Update Service 
