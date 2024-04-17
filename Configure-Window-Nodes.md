@@ -23,10 +23,10 @@ _mgmt01 has GUI for us to use, when you configure DC1 and DC2, they are run on w
 
 ### Install OpenSSH
 
-**There are two seperate ways to install OpenSSH as some folks have had issues with one way and not the other. Please see the two separate methods below**
+**There are two separate ways to install OpenSSH as some folks have had issues with one way and not the other. Please see the two separate methods below**
 
 ### **`Method One:`** 
-* check to see if the server is install with: 
+* check to see if the server is installed with: 
     * `Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'`
 
 * If **NotPresent** install it with: 
@@ -87,6 +87,36 @@ UsoClient StartDownload
 UsoClient Start Install
 UsoClient RestartDevice
 ````
+
+### Install OpenSSH
+
+* Make sure you are in powershell 
+   * you can do this by simply typing `powershell` into cmd
+
+* check to see if the server is installed with: 
+    * `Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'`
+
+* If **NotPresent** install it with: 
+    * `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+* **Start** the server with: 
+   * `Start-Service sshd`
+   * `Set-Service -Name sshd -StartupType 'Automatic'`
+
+* Make sure firewall is open on port 22 
+````
+New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\OpenSSH-win64\sshd.exe"
+````
+* Make Powershell the default for SSH 
+
+````
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true 
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+````
+
+* Reboot with `shutdown /t 0 /r`
+
+
+
 
 
 
