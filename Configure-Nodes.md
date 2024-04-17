@@ -22,6 +22,9 @@
 
 ### Install OpenSSH
 
+**There are two seperate ways to install OpenSSH as some folks have had issues with one way and not the other. Please see the two separate methods below**
+
+### **`Method One:`** 
 * check to see if the server is install with: 
     * `Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'`
 
@@ -31,8 +34,7 @@
    * `Start-Service sshd`
    * `Set-Service -Name sshd -StartupType 'Automatic'`
 
-> _you might find that installing it this way does not work. If that is the case, then follow the steps below this as another way of installation_
-
+### **`Method Two:`** 
 
 * **Download** OpenSSH-Win64 zip on each machine at (https://github.com/PowerShell/Win32-OpenSSH/releases)
 * Follow these commands **regular** powershell
@@ -56,9 +58,11 @@ C:\OpenSSH-Win64\install-sshd.ps1
 &sc.exe start sshd
 ````
 
+### **`Do these steps for both method one and two`** 
+
 * Make sure firewall is open on port 22 
 ````
-New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\OpenSSH\sshd.exe"
+New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\OpenSSH-win64\sshd.exe"
 ````
 * Make Powershell the default for SSH 
 
