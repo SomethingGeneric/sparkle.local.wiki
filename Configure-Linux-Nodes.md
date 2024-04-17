@@ -6,7 +6,6 @@
 sudo adduser sparkle-deployer
 sudo passwd sparkle-deployer
 sudo usermod -aG wheel sparkle-deployer
-
 ````
 
 ### Start `sshd` 
@@ -16,5 +15,9 @@ sudo usermod -aG wheel sparkle-deployer
 * On all machines run: 
    * `systemctl start sshd` 
    * if you want to check the status of sshd use `systemctl status sshd`
+
+
+**Luckily setting up the nodes for Linux is way easier then setting up the windows nodes, so those 2 steps are all you should need!**
+
 
 
