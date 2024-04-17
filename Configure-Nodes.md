@@ -5,19 +5,20 @@
 
 ***
 
-## Linux Machines 
+## Linux Machines (`DHCP1`, `DHCP2`, and `Util`) 
 
-### `DHCP1` and `DHCP2`
 
-### `Util`
-
-## Windows Machines
-
-### `DC1`, `DC2` and `Mgmt01`
+## Windows Machines (`DC1`, `DC2` and `Mgmt01`) 
 
 * Within Server manager, make a domain admin account `sparkle-deployer` 
    * AD Users and Computers 
    * Add to **Domain Admin** group
+
+### Start Windows Update Service 
+
+* Open the **Services** application as an administrator
+* Go to Windows Update
+* Change from **disabled** to **Automatic**
 
 
 
