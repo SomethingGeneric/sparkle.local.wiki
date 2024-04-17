@@ -8,9 +8,8 @@
 
 [[Mgmt02-sparkle configuration]]
 
-[[Configure Linux Nodes
+[[Configure Nodes]]
 
-[[Configure Window Nodes]] 
 
 
 
