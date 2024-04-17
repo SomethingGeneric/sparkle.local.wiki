@@ -10,6 +10,8 @@
 
 ## Windows Machines (`DC1`, `DC2` and `Mgmt01`) 
 
+### **`Mgmt01`**
+
 * Within Server manager, make a domain admin account `sparkle-deployer` 
    * AD Users and Computers 
    * Add to **Domain Admin** group
