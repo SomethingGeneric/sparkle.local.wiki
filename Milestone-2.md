@@ -2,6 +2,7 @@
 
 [[dhcp1-razzle configuration]]
 
+[[dhcp2-dazzle configuration]]
 
 ## Ansible Configuration
 
