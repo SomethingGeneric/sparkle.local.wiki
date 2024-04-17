@@ -41,3 +41,11 @@ usermod -aG sudo sparkle
 ## Check for Internet Connectivity
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/131ce4e4-87ae-40da-802c-8e88a36c5470)
+
+## Make sure DNS is working
+
+* `nslookup` of `mgmt02-sparkle` (host machine) to make sure the record is working 
+* `nslookup` of `mgmt01-sparkle` to make sure machine can look up other hostnames
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/4c04c209-84e5-4234-9dd4-066336c53a7d)
+
