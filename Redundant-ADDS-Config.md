@@ -118,7 +118,7 @@ Following this, I navigated to DC02's DNS Manager to configure its DNS Server:
 
 Additional Note: Although both DNS servers on DC01 and DC02 will sync with one another periodically, you can used the following PowerShell commands to force a given server's DNS to sync their records:
 * `Enter-PSSession <DC01/DC02>`
-* `dnscmd /soneupdatefromds <domain_name.local>`
+* `dnscmd /zoneupdatefromds <domain_name.local>`
 
 
 
