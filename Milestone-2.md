@@ -5,6 +5,8 @@
 
 [[Mgmt02-sparkle configuration]]
 
+[[Configure Ansible Controller and Nodes]]
+
 
 <!-- Howdy Team! - Feel free to modify this page/headers if necessary, also this comment can also be removed when ready. -Mike 
 (Some left-over sparkles >> ✨✨✨) -->
