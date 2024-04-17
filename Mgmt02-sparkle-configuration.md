@@ -23,4 +23,12 @@ usermod -aG sudo sparkle
     * Preserve hostname in `vi /etc/cloud/cloud.cfg`
     * reboot
 
-## Configure IP address via `netplan` 
+## Configure IP address via `netplan`
+
+* `sudo vi /etc/netplan/00-installer-config.yaml`
+* change the yaml config file to include 
+    * 
+
+
+
+* `sudo netplan apply` 
