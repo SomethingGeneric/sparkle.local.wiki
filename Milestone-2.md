@@ -10,7 +10,9 @@
 
 [[Mgmt02-sparkle configuration]]
 
-[[Configure Nodes]]
+[[Configure Window Nodes]]
+
+[[Configure Linux Nodes]]
 
 [[Ansible Configuration]]
 
