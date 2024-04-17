@@ -32,8 +32,12 @@ usermod -aG sudo sparkle
     * include **route** so the machine knows the default gateway
     * include **nameservers** so that the machine can search the domain
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/5939533b-92f7-47d7-a89f-3a63254bcd10)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/34ce3b87-7aaa-4630-a47a-64ea17dbc421)
 
 > you will see two addresses under _nameservers_ because we have redundant ADDS, so if one DC  fails the other DC is still able to reach the machine. 
 
 * `sudo netplan apply` 
+
+## Check for Internet Connectivity
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/131ce4e4-87ae-40da-802c-8e88a36c5470)
