@@ -5,9 +5,6 @@
 
 ***
 
-## Linux Machines (`DHCP1`, `DHCP2`, and `Util`) 
-
-
 ## Windows Machines (`DC1`, `DC2` and `Mgmt01`) 
 
 ### **`Mgmt01`**
@@ -78,6 +75,19 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 * Reboot with `shutdown /t 0 /r`
 
 ### **`DC1 and DC2`**
+
+### Start Windows Update Service 
+
+* Type in the command `sc start wuauserv` 
+* If that doesn't work use the following commands: 
+
+````
+UsoClient StartScan
+UsoClient StartDownload
+UsoClient Start Install
+UsoClient RestartDevice
+````
+
 
 
 
