@@ -12,6 +12,8 @@
 
 ### **`Mgmt01`**
 
+_mgmt01 has GUI for us to use, when you configure DC1 and DC2, they are run on windows server core so we will have to use the CLI to configure the nodes_
+
 * Within Server manager, make a domain admin account `sparkle-deployer` 
    * AD Users and Computers 
    * Add to **Domain Admin** group
@@ -74,6 +76,9 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 ````
 
 * Reboot with `shutdown /t 0 /r`
+
+### **`DC1 and DC2`**
+
 
 
 
