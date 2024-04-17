@@ -39,9 +39,20 @@ Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'
 
 ````
 C:\OpenSSH-Win64\install-sshd.ps1
-&sc.exe config sshd start= auto
+&sc.exe config sshd start=auto
 &sc.exe config ssh-agent start=auto
 &sc.exe start sshd
+````
+
+* Make sure firewall is open on port 22 
+````
+New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\OpenSSH\sshd.exe"
+````
+* Make Powershell the default for SSH 
+
+````
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true 
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 ````
 
 
