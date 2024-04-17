@@ -65,6 +65,9 @@ C:\OpenSSH-Win64\install-sshd.ps1
 ````
 New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\OpenSSH-win64\sshd.exe"
 ````
+> If this doesn't work, open port 22 for all connections with: 
+> * `New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Profile 'Public'` 
+
 * Make Powershell the default for SSH 
 
 ````
@@ -108,7 +111,11 @@ UsoClient RestartDevice
 ````
 New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\OpenSSH-win64\sshd.exe"
 ````
-* Make Powershell the default for SSH 
+> If this doesn't work, open port 22 for all connections with: 
+> * `New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Profile 'Public'` 
+
+
+* Make Powershell the default for SSH
 
 ````
 Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true 
