@@ -19,6 +19,8 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
 
 }
 ```
+3. **Important:** the below config snippets for each individual machine must go **above** the snippet above which is used for both machines.
+4. If you encounter nonsensical seeming errors where DHCPD claims it can't read `/etc/dhcp/dhcpd.conf`, and the permissions are sane, then you might need to disable SELinux by changing the setting `SELINUX=` to `SELINUX=disabled` in `/etc/selinux/config` and rebooting.
 
 ## For `dhcp1-razzle`
 1. `nano /etc/dhcp/dhcpd.conf`
