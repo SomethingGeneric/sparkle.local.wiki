@@ -16,7 +16,7 @@ Creating this file will allow the `sparkle` user on the controller to execute co
 
 ## Create RSA Key pair on controller (mgmt2-sparkle)
 
-* On the controller (`mgmt02-sparkle) 
+* On the controller (`mgmt02-sparkle`) 
    * `ssh-keygen` 
 
 ## Copy keys to nodes 
