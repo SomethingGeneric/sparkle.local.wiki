@@ -19,4 +19,15 @@ Creating this file will allow the `sparkle` user on the controller to execute co
 * On the controller (`mgmt02-sparkle) 
    * `ssh-keygen` 
 
+## Copy keys to nodes 
+
+* `ssh-copy-id sparkle-deployer@hostname` 
+   * replace `hostname` with node name (you will copy them to every nodes) 
+* do the command above for all the nodes 
+   * `dc01-sparkle`
+   * `dc02-glitter` (not working)
+   * `mgmt01-sparkle` (not working)
+   * `util-sparkle` 
+   * `dhcp1-razzle` 
+   * `dhcp2-dazzle`
 
