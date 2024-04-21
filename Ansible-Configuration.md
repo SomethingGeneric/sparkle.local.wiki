@@ -5,8 +5,24 @@
 
 ## Set up Ansible Directory 
 
-* Make directory `ansible/roles` 
-    * `mkdir -p ansible/roles` 
+* Make directory `ansible` 
+    * `mkdir -p ansible` 
+
+## Create host files
+
+* Within the `ansible` directory make two hosts files, one for windows and one for linux. 
+* Put all your VM's hostnames in their respective files
+
+***
+
+* `vi windows_hosts.txt` 
+  
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/2c9ca8ff-8afe-4099-b4c0-863765206a9f)
+
+* `vi linux_hosts.txt` 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/0490a54b-1794-4cdd-8955-cd6e5cfea5d8)
+
 
 ## Create `/etc/sudoers.d/sys265` file 
 
@@ -30,7 +46,16 @@ Creating this file will allow the `sparkle` user on the controller to execute co
    * `util-sparkle` 
    * `dhcp1-razzle` 
    * `dhcp2-dazzle`
+## Add commands for passwordless SSH login 
 
+````
+eval $(ssh-agent)
+ssh-add -t 14400
+````
 
 ## Ping Linux hosts
+
+* `ansible all -m ping -i linux_hosts.txt`
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/7d4b933b-83a5-4d10-8807-bd35add3d68e)
 
