@@ -8,12 +8,13 @@ Mgmt02-sparkle will be used as the controller in deploying ansible playbooks to 
  
 ## Create a Named sudo user
 
-> Login to the ubuntu server as the default credentials 
+> Login to the ubuntu server as the default credentials
+> ## THIS USERNAME HAS TO BE THE SAME AS THE NODES YOU WILL BE COMMUNICATING WITH 
 
 ```
 sudo -i
-adduser sparkle
-usermod -aG sudo sparkle
+adduser sparkle-deployer
+usermod -aG sudo sparkle-deployer
 ```
 
 ## Change hostname 
@@ -48,9 +49,5 @@ usermod -aG sudo sparkle
 * `nslookup` of `mgmt01-sparkle` to make sure machine can look up other hostnames
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/4c04c209-84e5-4234-9dd4-066336c53a7d)
-
-
-
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/919a7785-c39d-471b-8a51-65ac28a9bf7b)
 
 
