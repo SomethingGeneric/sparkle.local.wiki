@@ -56,3 +56,6 @@ ssh-add -t 14400
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/7d4b933b-83a5-4d10-8807-bd35add3d68e)
 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/6539c9ef-0e37-4e98-bc34-345bfe4c30eb)
+
