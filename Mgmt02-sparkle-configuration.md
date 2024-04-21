@@ -49,3 +49,8 @@ usermod -aG sudo sparkle
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/4c04c209-84e5-4234-9dd4-066336c53a7d)
 
+
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/919a7785-c39d-471b-8a51-65ac28a9bf7b)
+
+
