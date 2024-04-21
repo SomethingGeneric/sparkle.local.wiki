@@ -31,3 +31,6 @@ Creating this file will allow the `sparkle` user on the controller to execute co
    * `dhcp1-razzle` 
    * `dhcp2-dazzle`
 
+
+## Ping Linux hosts
+
