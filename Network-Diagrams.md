@@ -1,5 +1,6 @@
 ## Milestone 1 
 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/3636983e-0a8e-44ad-a2a2-8b10e03142dd)
 
 
 ## Milestone 2 
