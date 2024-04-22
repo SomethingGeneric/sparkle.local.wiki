@@ -125,32 +125,29 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 > ### Alternative Method 
 > _If the method above does not work you can try downloading the zip file like was done above, using powershell._
 > 
-> * **Download** OpenSSH-Win64 zip on each machine at (https://github.com/PowerShell/Win32-OpenSSH/releases)
-* Follow these commands **regular** powershell
-
-````
-Unblock-File .\Downloads\OpenSSH-Win64.zip
-Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .
-
-# don't forget the period at the end of the command above!!!
-
-Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'
-&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX
-````
-
-* Follow these commands in **administrative** powershell
-
-````
-C:\OpenSSH-Win64\install-sshd.ps1
-&sc.exe config sshd start=auto
-&sc.exe config ssh-agent start=auto
-&sc.exe start sshd
-````
+> * **Download** OpenSSH-Win64 zip by using the `Invoke-WebRequest` command on powershell
+> ````
+> Invoke-WebRequest -Uri "https://github.com/PowerShell/Win32-OpenSSH/releases/download/v9.5.0.0p1-Beta/OpenSSH-Win64.zip" -OutFile "C:\Users\Sparkle-deployer\OpenSSH-Win64.zip"
+> ````
 > 
+> ````
+> Unblock-File .\Downloads\OpenSSH-Win64.zip
+> Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .
 > 
+> # don't forget the period at the end of the command above!!!
+> ````` 
 > 
+> * make sure you go to C:\Program Files when doing the following commands! 
 > 
-> 
+> ````
+> Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'
+> &icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX
+> C:\OpenSSH-Win64\install-sshd.ps1
+> &sc.exe config sshd start=auto
+> &sc.exe config ssh-agent start=auto
+> &sc.exe start sshd
+> ````
+
 
 
 
