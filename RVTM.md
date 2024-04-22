@@ -11,9 +11,9 @@
 
 | Requirement| Description | 
 | -------- | --------------- |
-| Redundant Linux DHCP works|  Ur mom
-| Ansible Controller and nodes are configured| ur mom 
-| Util is domain joined | ur mom 
-| MGMT02 configured | ur mom 
+| Redundant Linux DHCP works| `dhcp1-razzle` and `dhcp2-dazzle` can both provision IP addresses to client machines (workstations) even if one is down. 
+| Ansible Controller and nodes are configured| `mgmt02-sparkle` is configured as the Ansible Controller with the username, `sparkle-deployer`. Machines: `util-sparkle`, `dc01-sparkle`, `dc02-glitter`, `mgmt01-sparkle`, `dhcp1-razzle`, and `dhcp2-dazzle` are configured as ansible nodes with the username `sparkle-deployer`. 
+| Util is domain joined | `util-sparkle` is configured and is domain joined. 
+| MGMT02 configured | `mgmt02-sparkle` is configured with hostname, IP address, DNS records and has WAN and LAN connectivity.
 
 
