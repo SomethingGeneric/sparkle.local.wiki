@@ -8,8 +8,9 @@
 
 [[RVTM]]
 
-Your team is going to build a medium-sized enterprise from scratch for a client over a period of some weeks. Your team will demonstrate your integration efforts to a client manager as part of user acceptance testing in a series of milestones.  
+For this final project our team was tasked with building a medium-sized enterprise from scratch for a client over a period of some weeks. As part of this project we demonstrate integration efforts to a client manager as a part of user acceptance testing in a series of milestones, as seen below.
 
+### **Build documentation can be found by clicking on each Milestone header!**
 
 # [[Milestone 1]] 
 
