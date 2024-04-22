@@ -58,6 +58,8 @@ ssh-add -t 14400
 
 ## Ping Windows Hosts
 
+> OpenSSH will create SSH key on systems once it is install. This is why you don't need to copy the keys to the windows machine before you can ping them with anisble, all you have to do it have OpenSSH set up. 
+
 * `ansible windows -i windows_hosts.txt -m win_ping -u sparkle-deployer@sparkle.local --ask-pass` 
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/3fef0bd1-76a3-421f-b44c-ab25cccae032)
