@@ -56,6 +56,10 @@ ssh-add -t 14400
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/7d4b933b-83a5-4d10-8807-bd35add3d68e)
 
+## Ping Windows Hosts
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/6539c9ef-0e37-4e98-bc34-345bfe4c30eb)
+* `ansible windows -i windows_hosts.txt -m win_ping -u sparkle-deployer@sparkle.local --ask-pass` 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/3fef0bd1-76a3-421f-b44c-ab25cccae032)
+
 
