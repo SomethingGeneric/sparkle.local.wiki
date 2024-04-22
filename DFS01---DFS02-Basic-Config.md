@@ -3,13 +3,16 @@
 ### Rename PC to `dfs01-shimmer`
 * Run `sconfig` > Select `Computer Name` > Input computer name (e.g. dfs01-shimmer) > Lastly, exit to the Main Menu and Reboot.
 
-(Screenshot)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/a85b7430-57c7-4b36-9870-54ad8118f0a5)
+
 > ^^Screenshot of `sconfig` being used the hostname successfully configured for `dfs01-shimmer`.
 
 ### Configure Static IP
 * Run `sconfig` > Select `Network Settings` > Select Network Adapter > Configure IP information > Lastly, exit to Main Menu and the new Static IP should now be set.
 
-(Screenshot)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/e51a1f35-c63a-4ddd-aec4-fd7ce64b8fe9)
+
+
 > ^^Screenshot of `sconfig` being used to show the IP settings for `dfs01-shimmer`.
 
 ### Joining `dfs01-shimmer` to the domain
