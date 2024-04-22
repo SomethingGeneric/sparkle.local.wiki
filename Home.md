@@ -31,7 +31,7 @@ Incorporates the following [GitHub features](https://github.com/features#feature
 
 Additionally: 
 * Build **documentation** for each system involved
-* Build [RVTM](https://www.systemsengineeringtraining.com/systems-engineering-glossary/requirements-verification-traceability-matrix#:~:text=Definition,for%20each%20requirement%20are%20included.) that is in progress for each system
+* Build [RVTM](https://github.com/SomethingGeneric/sparkle.local/wiki/RVTM) that is in progress for each system
 * Build **Network Diagram** with relevant details and design via [https://www.planttext.com/](https://www.planttext.com/)
 [Example Network Diagram Here](https://docs.google.com/document/d/1FiZtQdYobiu89nQa9IqZQSiq7CjZgDhhoOeFY61S8ws/edit) 
    * IPs, Hostnames, OS's, Services (some servers might have 2+ services, so include them as well)
