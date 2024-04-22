@@ -40,6 +40,7 @@ The setup for `DFS02` will be similar to the configuration for `DFS01`. The only
 ## Adding DFS01 and DFS02 to the list of managed servers on Mgmt01
 * On `Mgmt01`, Open `Server Manager` > Select `Manage` > `Add Servers` > `Find Now` > Add both `DFS01` and `DFS02` to be managed by Mgmt01 > Click `OK` to apply changes.
 
-(Screenshot)
-> ^^Screenshot of `Server Manager` being used to add both `dfs01-shimmer` and `dfs02-shine` to `Mgmt01`'s Server Management Panel.
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/f8802fd3-b90c-4ac6-b6e5-8e287d871d29)
+
+> ^^Screenshot of `Server Manager` being used to successfully add both `dfs01-shimmer` and `dfs02-shine` to `Mgmt01`'s Server Management Panel.
 
