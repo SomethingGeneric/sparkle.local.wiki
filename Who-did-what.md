@@ -5,11 +5,11 @@
 | Network Diagram | Mike
 | `DC1` | Mike
 | `DC2` | Mike
-| `DFS1` | Matt and Mike 
-| `DFS2` | Matt and Mike
+| `DFS1` | Mike 
+| `DFS2` | Mike
 | `DHCP1` | Matt 
 | `DHCP2` | Matt
-| `Docker` | Hanne 
+| `Docker` | Matt
 | `Fw1` | Matt 
 | `mgmt1` | Mike
 | `mgmt2` | Mike and Hanne
