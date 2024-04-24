@@ -4,4 +4,6 @@
 
 ## Current Environment Network Diagram
 
-<!-- Note-to-Self: Final Network Diagram Goes Here -->
+
+## Current Environment Network Diagram
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/d9d67d05-5018-4de6-bcd9-5493579ec27c)
