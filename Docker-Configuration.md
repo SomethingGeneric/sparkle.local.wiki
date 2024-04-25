@@ -37,6 +37,6 @@ I cloned it with `git clone`, then `cd sparkle.local/docker && docker compose up
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/bfae0b68-0045-4d65-90bd-eaa4e759ed05)
 
-Test Wiki Page
+## Test Wiki Page
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/ccf64e36-a47c-4625-856b-fb1b65d67824)
 
