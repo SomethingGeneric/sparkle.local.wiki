@@ -31,7 +31,7 @@ And then, finally, so that the user doesn't have to `sudo docker`, you can optio
 `sudo usermod -aG docker <your_users_login_name>`
 
 ## Wiki.js Setup
-To set up Wiki.js, I adapted a `compose.yaml` which you can find [here](https://github.com/SomethingGeneric/sparkle.local/blob/main/docker/compose.yaml) from their official example that you can find [here.](https://docs.requarks.io/install/docker#using-docker-compose)
+To set up Wiki.js (a wiki software with similar usage to MediaWiki, but easier to manage), I adapted a `compose.yaml` which you can find [here](https://github.com/SomethingGeneric/sparkle.local/blob/main/docker/compose.yaml) from their official example that you can find [here.](https://docs.requarks.io/install/docker#using-docker-compose)
 
 I cloned it with `git clone`, then `cd sparkle.local/docker && docker compose up -d` 
 
