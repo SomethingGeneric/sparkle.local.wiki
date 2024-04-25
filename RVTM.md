@@ -1,5 +1,5 @@
 
-## [[Milestone 1]]
+## [[Milestone 1]] ✨
 | Requirement| Description | Test | 
 | -------- | --------------- | ------------ | 
 | Routing Works | `mgmt01-spakrle`, `fw01-sparkle`, `wk01-sparkle`, and `wk02-sparkle` are able to communicate via ICMP. `fw01-sparkle` is configured via web interface on a workstation. Workstations and `mgmt01-sparkle` are able to access WAN and LAN routing. | [1](https://drive.google.com/file/d/1X73yFXfMlDY5kVxrW-HQJQdApCPTxk9F/view?usp=sharing)
@@ -7,7 +7,7 @@
 | W1 and W2 are domain joined | Workstations are connected to the `sparkle.local` domain | [3](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#workstations)
 | Redundant ADDS | User should be able to turn off either DC1 or DC2 and still be able to manage AD via workstations or `mgmt01-sparkle` | [4](https://drive.google.com/file/d/1OnfSBxv5aCLbfHqjwoHPYf7aqOBLhu7x/view?usp=sharing)
 
-## [[Milestone 2]]
+## [[Milestone 2]] ✨
 
 | Requirement| Description | Test | 
 | -------- | --------------- | ----- | 
