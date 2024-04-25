@@ -1,4 +1,4 @@
-# SYS-265-01 Final Group Project 
+# ✨ SYS-265-01 Final Group Project ✨
 
 [Final Project Google Doc](https://drive.google.com/file/d/1SVONZl8x5CNDu0ToLEhBTw8VIaoygdtk/view?usp=sharing)
 
@@ -6,7 +6,7 @@ For this final project our team was tasked with building a medium-sized enterpri
 
 *** 
 
-## System Infrastructure and Project Assignments 
+## ✨ System Infrastructure and Project Assignments✨  
 | Item | OS | IP address| Documentation | Person | 
 | -------- | --------------- | --------- | ------| ----- |  
 | `DC01-sparkle` <br> `DC02-sparkle` | Server Core 2019 | `172.16.1.12`<br> `172.16.1.13` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#dc01--dc02---win-server-2016-core) | Mike
@@ -27,7 +27,7 @@ For this final project our team was tasked with building a medium-sized enterpri
 ### **Build documentation can also be found by clicking on each Milestone header!** 
 
 
-# [[Milestone 1]] 
+# ✨ [[Milestone 1]] ✨ 
 
 **Provide a link to your group GitHub repo that shows:**
 
@@ -58,7 +58,7 @@ Quick **Video** proving:
    * Reference Network Diagram
    * All Team Members present on their GitHub repo portions referencing their features listed above
 
-# [[Milestone 2]] 
+# ✨ [[Milestone 2]] ✨ 
 
 **Provide a link to your team's GitHub repo that shows the build documentation for each system involved as well as the RVTM that is in progress for each system.**
 
@@ -85,7 +85,7 @@ Quick **Video** proving:
 * Reference Updated Network Diagram, different from Milestone 01
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
-# [[Final]] 
+# ✨ [[Final]] ✨ 
 
 * Incorporating the following [GitHub features](https://github.com/features#features-project-management): [Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Issues](https://docs.github.com/en/issues), [Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels), [Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones) and [Boards](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout)
 * Docker service is deployed
