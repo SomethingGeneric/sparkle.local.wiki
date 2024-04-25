@@ -52,3 +52,14 @@ For this task, I installed and used the `realmd` command to join `util-sparkle` 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/88867990-c0d0-4e8c-a24a-270081e5d98d)
 
 > Screenshot of a successful login to the `sparkle.local` domain on `util-sparkle` using the `mike-adm` domain user account. 
+
+## Deploying Forgejo via Ansible
+
+The `util-sparkle` machine already had the `sparkle-deployer` account added, with SSH key, so Ansible playbooks run on the machine.
+
+The playbook we've written for Forgejo which you can find [here](https://github.com/SomethingGeneric/sparkle.local/blob/main/ansible/forgejo.yml) took an awful lot of debugging, but it should:tm: now work flawlessly on any CentOS machine. (Maybe other EL* but we can't promise that.)
+
+Forgejo web UI on port 3000:
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/0ac1004a-25ab-44f3-8a27-d50734155057)
+
