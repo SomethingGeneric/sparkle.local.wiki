@@ -20,7 +20,7 @@
 
 | Requirement| Description | Test | 
 | -------- | --------------- | ----- | 
-| Redundant Linux DHCP works| `dhcp1-razzle` and `dhcp2-dazzle` can both provision IP addresses to client machines (workstations) even if one is down. | [1](https://drive.google.com/file/d/1M5NIp-ZImGWIOmKkqCt7QUjnKkfLQHz4/view?usp=sharing)
+| Linux Admins| | 1
 
 
 
