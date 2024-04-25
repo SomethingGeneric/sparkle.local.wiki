@@ -30,6 +30,14 @@ sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plug
 And then, finally, so that the user doesn't have to `sudo docker`, you can optionally also
 `sudo usermod -aG docker <your_users_login_name>`
 
+## Docker Setup (via Ansible)
+A playbook version of the above steps can be found [here](https://github.com/SomethingGeneric/sparkle.local/blob/main/ansible/docker.yml), which, when run from `mgmt02`, can install docker onto `docker-sparkle` (or other hosts if they're in an inventory file and you change the `hosts:` block at the top of the playbook.
+
+You can see an example of the playbook running below:
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/bfdcd0e9-e624-4143-8193-7071128cb2e7)
+
+
 ## Wiki.js Setup
 To set up Wiki.js (a wiki software with similar usage to MediaWiki, but easier to manage), I adapted a `compose.yaml` which you can find [here](https://github.com/SomethingGeneric/sparkle.local/blob/main/docker/compose.yaml) from their official example that you can find [here.](https://docs.requarks.io/install/docker#using-docker-compose)
 
