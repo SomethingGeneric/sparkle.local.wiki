@@ -16,4 +16,11 @@
 | Util is domain joined | `util-sparkle` is configured and is domain joined. | [3](https://drive.google.com/file/d/1kqWFp-HTDhLX4z0LLSUTrpAEHW-_L8z_/view?usp=sharing)
 | MGMT02 configured | `mgmt02-sparkle` is configured with hostname, IP address, DNS records and has WAN and LAN connectivity. | [4](https://github.com/SomethingGeneric/sparkle.local/wiki/Mgmt02-sparkle-configuration)
 
+## [[Final]] ✨
+
+| Requirement| Description | Test | 
+| -------- | --------------- | ----- | 
+| Redundant Linux DHCP works| `dhcp1-razzle` and `dhcp2-dazzle` can both provision IP addresses to client machines (workstations) even if one is down. | [1](https://drive.google.com/file/d/1M5NIp-ZImGWIOmKkqCt7QUjnKkfLQHz4/view?usp=sharing)
+
+
 
