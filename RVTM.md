@@ -7,10 +7,10 @@
 | W1 and W2 are domain joined | Workstations are connected to the `sparkle.local` domain | [3](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#workstations)
 | Redundant ADDS | User should be able to turn off either DC1 or DC2 and still be able to manage AD via workstations or `mgmt01-sparkle` | [4](https://drive.google.com/file/d/1OnfSBxv5aCLbfHqjwoHPYf7aqOBLhu7x/view?usp=sharing)
 
-## Milestone 2
+## [[Milestone 2]]
 
-| Requirement| Description | 
-| -------- | --------------- |
+| Requirement| Description | Test | 
+| -------- | --------------- | ----- | 
 | Redundant Linux DHCP works| `dhcp1-razzle` and `dhcp2-dazzle` can both provision IP addresses to client machines (workstations) even if one is down. 
 | Ansible Controller and nodes are configured| `mgmt02-sparkle` is configured as the Ansible Controller with the username, `sparkle-deployer`. Machines: `util-sparkle`, `dc01-sparkle`, `dc02-glitter`, `mgmt01-sparkle`, `dhcp1-razzle`, and `dhcp2-dazzle` are configured as ansible nodes with the username `sparkle-deployer`. 
 | Util is domain joined | `util-sparkle` is configured and is domain joined. 
