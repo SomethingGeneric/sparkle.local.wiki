@@ -2,19 +2,29 @@
 
 [Final Project Google Doc](https://drive.google.com/file/d/1SVONZl8x5CNDu0ToLEhBTw8VIaoygdtk/view?usp=sharing)
 
-[[System Infrastructure]]
-
-[[System Infrastructure and Assignments]]
-
-[[Who did what]]
-
-[[RVTM]]
-
-[[Network Diagrams]]
-
 For this final project our team was tasked with building a medium-sized enterprise from scratch for a client over a period of some weeks. As part of this project we demonstrate integration efforts to a client manager as a part of user acceptance testing in a series of milestones, as seen below.
 
-### **Build documentation can be found by clicking on each Milestone header!**
+*** 
+
+## System Infrastructure and Project Assignments 
+| Item | OS | IP address| Documentation | Person | 
+| -------- | --------------- | --------- | ------| ----- |  
+| `DC1` and `DC2` | | | | Mike
+| `DFS1` and `DFS2` | | | |  Mike 
+| `DHCP1` and `DHCP2` | | | | Matt 
+| `Docker` | | | | Matt
+| `Fw1` | | | |  Matt 
+| `mgmt1` | | | | Mike
+| `mgmt2` | | | | Mike and Hanne
+| `util` | | | | Mike + Matt
+| `w1` and `w2` | | | | Hanne 
+| Network Diagram | N/A | N/A  | [Network Diagrams ](https://github.com/SomethingGeneric/sparkle.local/wiki/Network-Diagrams) | Mike
+| RTVM | N/A | N/A | [RVTM Link ](https://github.com/SomethingGeneric/sparkle.local/wiki/RVTM) | Hanne
+| Videos| N/A | N/A |[Milestone 1](https://drive.google.com/file/d/1B6poQ6Vuv7A4Kv1RKGZt85pPdG4LWwdO/view?usp=sharing) <br> [Milestone 2](https://drive.google.com/file/d/1-_9_1h_7cpZKqk2ecxWXVxC6zZBd91z0/view?usp=sharing) | Hanne
+
+
+### **Build documentation can also be found by clicking on each Milestone header!** 
+
 
 # [[Milestone 1]] 
 
