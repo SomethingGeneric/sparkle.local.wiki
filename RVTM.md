@@ -20,7 +20,7 @@
 
 | Requirement| Description | Test | 
 | -------- | --------------- | ----- | 
-| Docker service is deployed | 
+| Docker service | `docker` machine is configured and a service is deployed via docker.
 | DFS based profiles | `DFS1` and `DFS2` are configured and Domain Group Policy is created that moves `w1` and `w2` user profiles and home directories to a DFS share. 
 | Ansible Services | **1.** Use Ansible to install an apt-package <br> **2.** Use Ansible to install a yum package. 
 | Ansible Users | **1.** Use Ansible to add a new Linux local user <br> **2.** Use Ansible to add a new Windows domain user.
