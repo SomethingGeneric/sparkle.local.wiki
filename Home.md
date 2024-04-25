@@ -12,8 +12,8 @@ For this final project our team was tasked with building a medium-sized enterpri
 | `DC01-sparkle` <br> `DC02-sparkle` | Server Core 2019 | `172.16.1.12`<br> `172.16.1.13` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#dc01--dc02---win-server-2016-core) | Mike
 | `DFS1` <br> `DFS2` | | | |  Mike 
 | `dhcp1-razzle` <br> `dhcp2-dazzle` | CentOS 7 | `172.16.1.10` <br> `172.16.1.11` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-2#redundant-dhcp) | Matt 
-| `docker-sparkle` | | | | Matt
-| `fw101-sparkle` | | | |  Matt 
+| `docker-sparkle` | Ubuntu | `172.16.1.5` | [config documentation ](https://github.com/SomethingGeneric/sparkle.local/wiki/Docker-Configuration) | Matt
+| `fw101-sparkle` | PfSense | WAN: `10.0.17.75` <br> LAN: `172.16.1.2` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#firewall-router---pfsense) |  Matt 
 | `mgmt01-sparkle` | | | | Mike
 | `mgmt02-sparkle` | | | | Mike and Hanne
 | `util` | | | | Mike + Matt
