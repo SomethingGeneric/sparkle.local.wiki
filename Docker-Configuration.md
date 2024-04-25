@@ -29,3 +29,8 @@ sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plug
 
 And then, finally, so that the user doesn't have to `sudo docker`, you can optionally also
 `sudo usermod -aG docker <your_users_login_name>`
+
+## Wiki.js Setup
+To set up Wiki.js, I adapted a `compose.yaml` which you can find [here](https://github.com/SomethingGeneric/sparkle.local/blob/main/docker/compose.yaml) from their official example that you can find [here.](https://docs.requarks.io/install/docker#using-docker-compose)
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/12242178/bfae0b68-0045-4d65-90bd-eaa4e759ed05)
