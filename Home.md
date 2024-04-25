@@ -14,7 +14,7 @@ For this final project our team was tasked with building a medium-sized enterpri
 | `dhcp1-razzle` <br> `dhcp2-dazzle` | CentOS 7 | `172.16.1.10` <br> `172.16.1.11` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-2#redundant-dhcp) | Matt 
 | `docker-sparkle` | Ubuntu | `172.16.1.5` | [config documentation ](https://github.com/SomethingGeneric/sparkle.local/wiki/Docker-Configuration) | Matt
 | `fw101-sparkle` | PfSense | WAN: `10.0.17.75` <br> LAN: `172.16.1.2` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#firewall-router---pfsense) |  Matt 
-| `mgmt01-sparkle` |Server 2019 GUI | `172.16.1.14` | MISSING | Mike
+| `mgmt01-sparkle` |Server 2019 GUI | `172.16.1.14` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Redundant-ADDS-Config#mgmt01-setup)| Mike
 | `mgmt02-sparkle` |Ubuntu | `172.16.1.16` |[config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Mgmt02-sparkle-configuration)  | Mike and Hanne
 | `util` | CentOS 7| `172.16.1.15`| [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Util-Configuration) | Mike + Matt
 | `w1` and `w2` | Windows 10|`172.16.0.100` <br> `172.16.0.101`| [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#workstations) | Hanne 
