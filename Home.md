@@ -9,13 +9,13 @@ For this final project our team was tasked with building a medium-sized enterpri
 ## System Infrastructure and Project Assignments 
 | Item | OS | IP address| Documentation | Person | 
 | -------- | --------------- | --------- | ------| ----- |  
-| `DC1` and `DC2` | | | | Mike
-| `DFS1` and `DFS2` | | | |  Mike 
-| `DHCP1` and `DHCP2` | | | | Matt 
-| `Docker` | | | | Matt
-| `Fw1` | | | |  Matt 
-| `mgmt1` | | | | Mike
-| `mgmt2` | | | | Mike and Hanne
+| `DC01-sparkle` <br> `DC02-sparkle` | Server Core 2019 | `172.16.1.12`<br> `172.16.1.13` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#dc01--dc02---win-server-2016-core) | Mike
+| `DFS1` <br> `DFS2` | | | |  Mike 
+| `dhcp1-razzle` <br> `dhcp2-dazzle` | CentOS 7 | `172.16.1.10` <br> `172.16.1.11` | [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-2#redundant-dhcp) | Matt 
+| `docker-sparkle` | | | | Matt
+| `fw101-sparkle` | | | |  Matt 
+| `mgmt01-sparkle` | | | | Mike
+| `mgmt02-sparkle` | | | | Mike and Hanne
 | `util` | | | | Mike + Matt
 | `w1` and `w2` | | | | Hanne 
 | Network Diagram | N/A | N/A  | [Network Diagrams ](https://github.com/SomethingGeneric/sparkle.local/wiki/Network-Diagrams) | Mike
