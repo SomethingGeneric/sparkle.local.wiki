@@ -24,7 +24,7 @@
 | DFS based profiles | 
 | Ansible Services | 
 | Ansible Users | 
-| Group Policy | AD security group is created called `linux-admins`. Members of this group should be able to sudo to root on one of the Linux systems. <br> Domain Group Policy is created that allows `w1` and `w2` to remote desktop between one another. <br> Domain Group Policy that applies corporate wallpaper to `w1`, `w2` and `mgmt1`. <br> Domain Group Policy that moves `w1` and `w2` user profiles and home directories to a DFS share. 
+| Group Policy | **1.** AD security group is created called `linux-admins`. Members of this group should be able to sudo to root on one of the Linux systems. <br> **2.** Domain Group Policy is created that allows `w1` and `w2` to remote desktop between one another. <br> **3.** Domain Group Policy that applies corporate wallpaper to `w1`, `w2` and `mgmt1`. <br> **4.** Domain Group Policy that moves `w1` and `w2` user profiles and home directories to a DFS share. 
 
 
 
