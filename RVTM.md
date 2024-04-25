@@ -1,5 +1,5 @@
 
-## Milestone 1
+## [[Milestone 1]]
 | Requirement| Description | Test | 
 | -------- | --------------- | ------------ | 
 | Routing Works | `mgmt01-spakrle`, `fw01-sparkle`, `wk01-sparkle`, and `wk02-sparkle` are able to communicate via ICMP. `fw01-sparkle` is configured via web interface on a workstation. Workstations and `mgmt01-sparkle` are able to access WAN and LAN routing.
