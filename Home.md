@@ -19,7 +19,7 @@ For this final project our team was tasked with building a medium-sized enterpri
 | `util` | CentOS 7| `172.16.1.15`| [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Util-Configuration) | Mike + Matt
 | `w1` and `w2` | Windows 10|`172.16.0.100` <br> `172.16.0.101`| [config documentation](https://github.com/SomethingGeneric/sparkle.local/wiki/Milestone-1#workstations) | Hanne 
 | Network Diagram | N/A | N/A  | [Network Diagrams ](https://github.com/SomethingGeneric/sparkle.local/wiki/Network-Diagrams) | Mike
-| RTVM | N/A | N/A | [RVTM Link ](https://github.com/SomethingGeneric/sparkle.local/wiki/RVTM) | Hanne
+| RVTM | N/A | N/A | [RVTM Link ](https://github.com/SomethingGeneric/sparkle.local/wiki/RVTM) | Hanne
 | Videos| N/A | N/A |[Milestone 1](https://drive.google.com/file/d/1B6poQ6Vuv7A4Kv1RKGZt85pPdG4LWwdO/view?usp=sharing) <br> [Milestone 2](https://drive.google.com/file/d/1-_9_1h_7cpZKqk2ecxWXVxC6zZBd91z0/view?usp=sharing) | Hanne
 
 ### **Build documentation can also be found by clicking on each Milestone header!** 
