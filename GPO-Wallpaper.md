@@ -1,4 +1,4 @@
-## Creating a new Network Share for the Wallpaper GPO:
+## Creating a New Network Share for the Wallpaper GPO:
 
 On mgmt01, I first created a new network share to store the wallpaper to be used in the GPO. (This allows the GPO's wallpaper to be accessible by systems on the network). In order to do this task, I used the following steps:
 *  `Server Manager` > `“File and Storage Services”` > `“Shares”` > Right-click and select `“New Share…”` > Select `“SMB Share - Quick”` > Select a server to host the share (ex. DC01) > Enter a name for the new share under `“Share name”` > Accept the Defaults for `“Share settings”` and `“Share Permissions”` > and select `“Create”` to create the new network drive.
