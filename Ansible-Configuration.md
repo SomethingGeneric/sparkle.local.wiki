@@ -45,6 +45,8 @@ Creating this file will allow the `sparkle` user on the controller to execute co
    * `dhcp2-dazzle`
 ## Add commands for passwordless SSH login 
 
+> Make sure you re-run these commands everytime you come back to your machine! 
+
 ````
 eval $(ssh-agent)
 ssh-add -t 14400
