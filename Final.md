@@ -9,6 +9,8 @@
 
 ## Ansible Users - Hanne
 
+[[Playbook for Linux Users]]
+
 ## Group Policy - Mike
 [[GPO Wallpaper]]\
 [[GPO Remote Desktop]]
