@@ -20,6 +20,6 @@ sudo usermod -aG wheel sparkle-deployer
 
 Creating this file will allow the `sparkle-deployer` user on the controller to execute command without having to elevate to root user via `sudo` 
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/ae2793e2-3efd-4dc3-ab57-c150cfdd51dc)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/93480a63-1204-4c34-9718-925bd592c381)
 
 **Luckily setting up the nodes for Linux is way easier then setting up the windows nodes, so those 2 steps are all you should need!**
