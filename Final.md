@@ -10,7 +10,7 @@
 ## Ansible Users - Hanne
 
 ## Group Policy - Mike
-[[GPO Wallpaper]]
+[[GPO Wallpaper]]\
 [[GPO Remote Desktop]]
 
 ## Current Environment Network Diagram
