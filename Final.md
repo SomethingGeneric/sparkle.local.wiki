@@ -6,15 +6,15 @@
 ## Docker
 [[Docker Configuration]]
 
-## Ansible Services - Matt
+## Ansible Services 
 
-## Ansible Users - Hanne
+## Ansible Users
 
 [[Playbook for Linux Users]]
 
 [[Playbook for Windows Domain User]]
 
-## Group Policy - Mike
+## Group Policy 
 [[GPO Wallpaper]]\
 [[GPO Remote Desktop]]
 
