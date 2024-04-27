@@ -42,7 +42,21 @@ Within the New Namespace Wizard, we can now configure the necessary settings to 
 After creating our root DFS network share, we can now configure the redundancy of our DFS Servers by setting up DFS Replication on both our DFS1 and DFS2 servers.
 * In `DFS Management`, Right-click `Replication` and select `New Replication Group…` to open the DFS Replication Group wizard.
 * From here: Select `Multipurpose replication group` > Enter a name for the new replication group (e.g “sparkle-group”) > Add servers to be members of the new replication group (“DFS01” + DFS02”) > Choose the `Full mesh` replication topology > Select the `Primary Member` Server (In this case, I choose dfs01 to be the primary member as it contains the root of the “sparkle-share” namespace share) > Specify the folders to be replicated between servers (again I specified the location of DFS01’s DFS share “C:\DFSRoots\sparkle-share”)
-* Next in `Local Path of share on Other Members`, I configured the DFS share to sync its files locally onto DFS02.
+* Next in `Local Path of share on Other Members`, I configured the DFS share to sync its files locally onto DFS02 (As shown in `Figures 7.1 + 7.2`).
 * To do this, I double-clicked on DFS02 and set its Membership status to `Enabled` and specified the local path of the dfs shared folder on the system > Following this, I clicked `OK’ to save this setting and then proceeded to `Create` the new Replication Group for the `sparkle-share` dfs folder.
+
+> Figures 7.1 + 7.2: VV\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/e93eacda-7336-44c3-ab17-10ce9963a507)\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/c26774a2-f573-4a1a-80aa-a045297c1eb1)
+
+
+
+## Modify DFS Share settings:
+Lastly, I decided to modify the DFS share settings for `sparkle-share` to allow necessary access permissions for user groups:
+* To modify share permissions, navigate to `Server Manager` > `File and Storage Services` > `Shares` and right-click on the new `sparkle-share` under `dfs01-shimmer` and select `Properties`.
+* In the `sparkle-share` properties, navigate to `Permissions` > `Customize permissions…` and configure the necessary user group permissions necessary for your environment.
+* For this implementation, I decided to give the `Domain Users` group `Read` and `Change` share permissions for the `sparkle-share`
+Additionally the `Domain Admins` Group was given Full Control NTFS Permissions while the `Domain Users` were given the Modify Permission.
+
 
 
