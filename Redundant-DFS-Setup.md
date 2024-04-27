@@ -56,7 +56,7 @@ After creating our root DFS network share, we can now configure the redundancy o
 Lastly, I decided to modify the DFS share settings for `sparkle-share` to allow necessary access permissions for user groups:
 * To modify share permissions, navigate to `Server Manager` > `File and Storage Services` > `Shares` and right-click on the new `sparkle-share` under `dfs01-shimmer` and select `Properties`.
 * In the `sparkle-share` properties, navigate to `Permissions` > `Customize permissions…` and configure the necessary user group permissions necessary for your environment.
-* For this implementation, I decided to give the `Domain Users` group `Read` and `Change` share permissions for the `sparkle-share`
+* For this implementation, I decided to give the `Domain Users` group `Full Control` share permissions for the `sparkle-share`
 Additionally the `Domain Admins` Group was given Full Control NTFS Permissions while the `Domain Users` were given the Modify Permission.
 
 > Figures 9.1 + 9.2: Screenshots of me configuring the Permissions and Sharing settings for the `sparkle-share` DFS Network share.\
