@@ -11,6 +11,8 @@
 
 [[Playbook for Linux Users]]
 
+[[Playbook for Windows Domain User]]
+
 ## Group Policy - Mike
 [[GPO Wallpaper]]\
 [[GPO Remote Desktop]]
