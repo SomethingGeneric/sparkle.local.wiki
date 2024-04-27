@@ -61,6 +61,6 @@ Additionally the `Domain Admins` Group was given Full Control NTFS Permissions w
 
 > Figures 9.1 + 9.2: Screenshots of me configuring the Permissions and Sharing settings for the `sparkle-share` DFS Network share.\
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/9f667278-4daa-47af-803b-afa4f9bf0fa5)\
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/6023bce4-4745-443d-b417-758c10dc4ce2)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/4027c7a3-8427-42c5-81ce-9ac2db16aa3e)
 
 Additional DFS and Redundant DFS setup information can be found here --> [Link](https://www.manageengine.com/products/desktop-central/how-to-setup-windows-dfs-share.html)
