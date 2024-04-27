@@ -27,7 +27,6 @@
 Ur mom
 ````
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/f60e1f5d-51ce-4dc4-94df-26909b665692)
 
 > Link Referenced: https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module
 
