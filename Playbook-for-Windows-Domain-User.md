@@ -13,6 +13,15 @@
 > 
 > Link: https://devops.stackexchange.com/questions/16532/ansible-playbook-fails-on-windows-server
 
+## Install `microsoft.ad` module 
+
+* Check to see if you have the `microsoft.ad` module installed 
+   * `ansible-galaxy collection list`
+* If not, then install it via: 
+   * `ansible-galaxy collection install microsoft.ad`
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9b4431f1-992e-40a6-8ade-2fe84a092405) 
+
 ## Make Playbook 
 ````
 Ur mom
