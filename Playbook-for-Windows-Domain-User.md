@@ -22,6 +22,8 @@
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9b4431f1-992e-40a6-8ade-2fe84a092405) 
 
+> Reference Link: https://docs.ansible.com/ansible/latest/collections/microsoft/ad/object_module.html
+
 ## Make Playbook 
 * Make `windows_domain_user.yml` file in the `ansible` directory.
 
@@ -46,7 +48,7 @@
 
 [Link to playbook](https://github.com/SomethingGeneric/sparkle.local/blob/main/ansible/windows_domain_user.yml)
 
-> Link Referenced: https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module
+> Link Referenced:  https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module
 
 ## Run Playbook 
 
