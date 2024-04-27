@@ -35,7 +35,6 @@ Ur mom
 
 * `ansible-playbook -u sparkle-deployer -i windows_hosts.txt windows_domain_user.yml --ask-pass`
 
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9d47bacc-c67b-4fbf-b236-05b28246f738)
 
 ## Check User by AD
 
