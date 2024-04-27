@@ -1,6 +1,7 @@
 ## DFS Based Profiles
 [[DFS01 + DFS02 Basic Config]]\
 [[Redundant DFS Setup]]
+[[GPO DFS Based Profiles]]
 
 ## Docker
 [[Docker Configuration]]
