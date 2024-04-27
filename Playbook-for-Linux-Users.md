@@ -42,3 +42,38 @@ ssh-add -t 14400
    * the `-i` flag lets you tell ansible which inventory file you will be using. 
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/a15f6b1b-cd9c-4c7c-92a9-880a38c60dc0)
+
+
+## SSH into new accounts on the linux machines! 
+
+### **`docker-sparkle`**
+
+* `ssh sparkle-gremlin@docker-sparkle` 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/e1530788-efa8-499e-8ed0-419d54af2695)
+
+### **`util-sparkle`**
+
+* `ssh sparkle-gremlin@util-sparkle`
+ 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/b8230271-f73c-4af1-bded-63d98015ed3c)
+
+
+### **`dhcp1-razzle`**
+
+* `ssh sparkle-gremlin@dchp1-razzle` 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/2d735ed8-bf86-4a86-a205-e73f3d386086)
+
+### **`dhcp2-dazzle`**
+
+* `ssh sparkle-gremlin@dchp2-dazzle` 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/d1f10466-91a3-4cfe-b5fe-467e6e5f75f2)
+
+
+
+
+
+
+
