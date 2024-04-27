@@ -35,7 +35,7 @@ Ur mom
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9d47bacc-c67b-4fbf-b236-05b28246f738)
 
-## Check AD User to see if the user is there
+## Check User by AD
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/4f550532-9c6e-40f2-b8aa-156a59f2d132)
 
