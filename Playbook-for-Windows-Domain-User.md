@@ -44,6 +44,7 @@
         domain_server: dc01-sparkle.sparkle.local
 ````
 
+[Link to playbook](https://github.com/SomethingGeneric/sparkle.local/blob/main/ansible/windows_domain_user.yml)
 
 > Link Referenced: https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module
 
