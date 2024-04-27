@@ -23,6 +23,8 @@
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9b4431f1-992e-40a6-8ade-2fe84a092405) 
 
 ## Make Playbook 
+* Make `windows_domain_user.yml` file in the `ansible` directory.
+
 ````
 ---
 - name: Create a new domain user
