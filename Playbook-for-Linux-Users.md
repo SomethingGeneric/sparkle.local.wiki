@@ -14,10 +14,6 @@ ssh-add -t 14400
 
 * use your favorite text editor to make your playbook! 
 
-
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9bcba765-fe67-45c9-aec9-6861d0222ca2)
-
-
 ````
 ---
 - name: Create a Linux Local User
