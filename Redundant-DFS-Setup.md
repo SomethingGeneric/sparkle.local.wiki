@@ -46,10 +46,11 @@ After creating our root DFS network share, we can now configure the redundancy o
 * To do this, I double-clicked on DFS02 and set its Membership status to `Enabled` and specified the local path of the dfs shared folder on the system > Following this, I clicked `OK’ to save this setting and then proceeded to `Create` the new Replication Group for the `sparkle-share` dfs folder.
 
 > Figures 7.1 + 7.2: VV\
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/e93eacda-7336-44c3-ab17-10ce9963a507)\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/076ec5de-23e3-4a56-b893-143b8ffd18bc)\
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/c26774a2-f573-4a1a-80aa-a045297c1eb1)
 
-
+> Figure 8: Screenshot of `DFS Management` being used to show `sparkle-share` successfully replicated on both `DFS01` and `DFS02`.\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/09afa793-ee22-4668-bb31-fe6190b74dfc)
 
 ## Modify DFS Share settings:
 Lastly, I decided to modify the DFS share settings for `sparkle-share` to allow necessary access permissions for user groups:
@@ -58,5 +59,8 @@ Lastly, I decided to modify the DFS share settings for `sparkle-share` to allow 
 * For this implementation, I decided to give the `Domain Users` group `Read` and `Change` share permissions for the `sparkle-share`
 Additionally the `Domain Admins` Group was given Full Control NTFS Permissions while the `Domain Users` were given the Modify Permission.
 
+> Figures 9.1 + 9.2: Screenshots of me configuring the Permissions and Sharing settings for the `sparkle-share` DFS Network share.\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/9f667278-4daa-47af-803b-afa4f9bf0fa5)\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/6023bce4-4745-443d-b417-758c10dc4ce2)
 
-
+Additional DFS and Redundant DFS setup information can be found here --> [Link](https://www.manageengine.com/products/desktop-central/how-to-setup-windows-dfs-share.html)
