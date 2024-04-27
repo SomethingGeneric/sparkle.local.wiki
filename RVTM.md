@@ -20,11 +20,11 @@
 
 | Requirement| Description | Test | 
 | -------- | --------------- | ----- | 
-| Docker service | `docker` machine is configured and a service is deployed via docker.
-| DFS based profiles | `DFS1` and `DFS2` are configured and Domain Group Policy is created that moves `w1` and `w2` user profiles and home directories to a DFS share. 
-| Ansible Services | **1.** Use Ansible to install an apt-package <br> **2.** Use Ansible to install a yum package. 
-| Ansible Users | **1.** Use Ansible to add a new Linux local user <br> **2.** Use Ansible to add a new Windows domain user.
-| Group Policy | **1.** AD security group is created called `linux-admins`. Members of this group should be able to sudo to root on one of the Linux systems. <br> **2.** Domain Group Policy is created that allows `w1` and `w2` to remote desktop between one another. <br> **3.** Domain Group Policy that applies corporate wallpaper to `w1`, `w2` and `mgmt1`. 
+| Docker service | `docker` machine is configured and a service is deployed via docker. | 1
+| DFS based profiles | `DFS1` and `DFS2` are configured and Domain Group Policy is created that moves `w1` and `w2` user profiles and home directories to a DFS share. | 2
+| Ansible Services | **3.** Use Ansible to install an apt-package <br> **4.** Use Ansible to install a yum package. | 3, 4  
+| Ansible Users | **5.** Use Ansible to add a new Linux local user <br> **6.** Use Ansible to add a new Windows domain user.| 5, 6
+| Group Policy | **7.** AD security group is created called `linux-admins`. Members of this group should be able to sudo to root on one of the Linux systems. <br> **8.** Domain Group Policy is created that allows `w1` and `w2` to remote desktop between one another. <br> **9.** Domain Group Policy that applies corporate wallpaper to `w1`, `w2` and `mgmt1`. | 7, 8, 9
 
 
 
