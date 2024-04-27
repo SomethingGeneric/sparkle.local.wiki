@@ -27,5 +27,25 @@
 Ur mom
 ````
 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/f60e1f5d-51ce-4dc4-94df-26909b665692)
+
 > Link Referenced: https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module
+
+## Run Playbook 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/9d47bacc-c67b-4fbf-b236-05b28246f738)
+
+## Check AD User to see if the user is there
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/4f550532-9c6e-40f2-b8aa-156a59f2d132)
+
+## Check User by SSH 
+
+* `ssh sparkle-daemon@mgmt01-sparkle` 
+* input the password you configured in your `.yml` file
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113212665/58c41d1b-6409-4c7d-bb77-01569c1780c5)
+
+
+
 
