@@ -43,8 +43,13 @@ From here, I then edited the new "DFS User Profiles and Home Directories" GPO so
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/199d89d1-1637-4240-8a40-af2b953501d2)
 
-## Applying and testing
+## Applying and Testing the New DFS User Profile GPO
 
+After applying the new DFS User Profile GPO, I then ran a `gpupdate /force` command on both `W01` and `W02` to apply the new Group Policy and then restarted each system to ensure that the GPO is also applied to each system. 
+* To verify that we are now using Roaming User profiles, I opened `Control Panel` on either Workstation machine and navigated to `System and Security` > `System` > `Advanced System Settings` > `Advanced` > Selected `Settings` under `User Profiles` > and verified that new users are now using `Roaming` User Profiles.
 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/847353af-f097-4e84-bc24-b2ffafd39ee2)
 
+* To verify that the new User Home Folder has been moved/configured, I opened `File Explorer` on a Workstation machine, selected `This PC` and verified that the current user is able to access the home folder (which should be a mounted network share mounted as the S:\ Drive)
 
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/9ee11c3f-2253-4885-8e6e-1ebeae1c88bb)
