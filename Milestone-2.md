@@ -1,20 +1,20 @@
 ## Redundant DHCP
 
-[[dhcp1-razzle configuration]]
+### [[dhcp1-razzle configuration]]
 
-[[dhcp2-dazzle configuration]]
+### [[dhcp2-dazzle configuration]]
 
-[[DHCPD Configuration]]
+### [[DHCPD Configuration]]
 
 ## Ansible Configuration
 
 [[Mgmt02-sparkle configuration]]
 
-[[Configure Window Nodes]]
+### [[Configure Window Nodes]]
 
-[[Configure Linux Nodes]]
+### [[Configure Linux Nodes]]
 
-[[Ansible Configuration]]
+### [[Ansible Configuration]]
 
 
 
