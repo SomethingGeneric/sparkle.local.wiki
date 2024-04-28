@@ -3,7 +3,7 @@
 
 [[Redundant DFS Setup]]
 
-[[GPO DFS Based Profiles]]
+[[GPO DFS Based Profiles & Home Directories]]
 
 ## Docker
 [[Docker Configuration]]
