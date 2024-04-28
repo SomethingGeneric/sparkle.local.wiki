@@ -11,9 +11,9 @@ DNS is enabled for LAN
 [[Redundant ADDS Config]]
 
 ## Workstations
-[[W1 Milestone 1]]
+### [[W1 Milestone 1]]
 
-[[W2 Milestone 1]]
+### [[W2 Milestone 1]]
 
 
 ## Current Environment Network Diagram
