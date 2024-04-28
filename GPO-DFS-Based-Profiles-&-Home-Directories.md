@@ -50,6 +50,6 @@ After applying the new DFS User Profile GPO, I then ran a `gpupdate /force` comm
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/847353af-f097-4e84-bc24-b2ffafd39ee2)
 
-* To verify that the new User Home Folder has been moved/configured, I opened `File Explorer` on a Workstation machine, selected `This PC` and verified that the current user is able to access the home folder (which should be a mounted network share mounted as the S:\ Drive)
+* To verify that the new User Home Folder has been moved/configured, I opened `File Explorer` on a Workstation machine, selected `This PC` and verified that the current user is able to access to their home folder (which should be a mounted network share mounted as the S:\ Drive)
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/9ee11c3f-2253-4885-8e6e-1ebeae1c88bb)
