@@ -1,30 +1,30 @@
 ## DFS Based Profiles
-[[DFS01 + DFS02 Basic Config]]
+### [[DFS01 + DFS02 Basic Config]]
 
-[[Redundant DFS Setup]]
+### [[Redundant DFS Setup]]
 
-[[GPO DFS Based Profiles & Home Directories]]
+### [[GPO DFS Based Profiles & Home Directories]]
 
 ## Docker
-[[Docker Configuration]]
+### [[Docker Configuration]]
 
 ## Ansible Services 
-[Forgejo on Util](https://github.com/SomethingGeneric/sparkle.local/wiki/Util-Configuration#deploying-forgejo-via-ansible)
+### [Forgejo on Util](https://github.com/SomethingGeneric/sparkle.local/wiki/Util-Configuration#deploying-forgejo-via-ansible)
 
 ## Ansible Users
 
-[[Playbook for Linux Users]]
+### [[Playbook for Linux Users]]
 
-[[Playbook for Windows Domain User]]
+### [[Playbook for Windows Domain User]]
 
 ## Group Policy 
 
-[[GPO Wallpaper]]
+### [[GPO Wallpaper]]
 
-[[GPO Remote Desktop]]
+### [[GPO Remote Desktop]]
 
 ## Sudo AD Group
-[[Configuring an AD Sudo Group]]
+### [[Configuring an AD Sudo Group]]
 
 
 ## Current Environment Network Diagram
