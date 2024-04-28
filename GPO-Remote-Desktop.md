@@ -6,7 +6,6 @@
 * In Group Policy Management, I then created a new GPO called "WKS Remote Desktop" under the "Computers GPO", which contained the Workstation Computers I wanted the GPO to apply. 
 * From here, I configured the security filtering to apply to the necessary groups, users, and computers.
 
-
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/5f30e2f4-9fbc-4568-a795-68a5bd840e62)
 > ^^ Screenshot of Group Policy Management being used to show the new Remote Desktop GPO created under the Computer OU
 
@@ -40,12 +39,11 @@ Additionally, I modified the properties for both the RDP (TCP + UDP) rules to `A
 > ^^ Screenshots me configuring additional settings for each RDP firewall rules to restrict user and computer access to RDP. 
 
 ### Adding Domain Users to Local WKS Remote Desktop Users Group
-(explain config process here)
+Lastly, I configured the `Restricted Groups` GPO settings to add the Sparkle.local `Domain Users` Group to the local `Remote Desktop Users` Group on W01 and W02. This is especially important as this essentially configures who is allowed to RDP into each workstation system (in this case, were allowing Domain Users to use RDP to login between W01 and W02). Additionally, this settings can be found under `Computer Configuration` > `Policies` > `Windows Settings` > `Security Settings` > `Restricted Groups`.
 
-(Screenshots)
-> ^^ Screenshots of me
-
-**This is especially important as this essentially configures who is allowed to RDP into each workstation system.
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/807725d4-0922-4a59-b33e-389538c8c26c)\
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/f9959dde-a5bd-433c-963b-d1725bd0beb6)
+> ^^ Screenshots of me using the Group Policy Management Editor on Mgmt01 to add the "Domain Users Group" to the local "Remote Desktop Users" group on W01 and W02 via GPO.
 
 ## Testing/Verifying RDP Connection Between W01 + W02
 In order to test RDP between W01 and W02, I logged into W01 as the `sparkle-adm` user who is a member of the `Domain Users` group. From here, I opened 
@@ -53,7 +51,6 @@ Remote Desktop Connection and entered the information to connect to W02.
 
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/fa74ad3e-1636-4fc1-ae99-8f04a3b8532b)
 > ^^ Screenshot of me using Remote Desktop Connection to connect to W02 via RDP
-
 
 After clicking on `Connect`, I was then able to successfully connect to W02 using RDP.
 
