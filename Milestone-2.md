@@ -8,7 +8,7 @@
 
 ## Ansible Configuration
 
-[[Mgmt02-sparkle configuration]]
+### [[Mgmt02-sparkle configuration]]
 
 ### [[Configure Window Nodes]]
 
@@ -24,7 +24,7 @@
 (Some left-over sparkles >> ✨✨✨) -->
 
 ## Domain Joined Linux System
-[[Util Configuration]]
+### [[Util Configuration]]
 
 
 ## Current Environment Network Diagram
