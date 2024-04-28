@@ -22,9 +22,28 @@ For each folder, I modified the Advanced Security Properties to Disable Inherita
 ![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/e5a68e52-38f3-47dd-a690-410b14386842)
 
 ## Configuring Roaming User Profiles and Home Directories via GPO
-Next I configured a new GPO to configure users logging into
+Next I configured a new GPO to configure users logging into either `W01` or `W02` use `Roaming User Profiles` and to store their User Profiles and Home Directories onto the DFS share. To do this, I opened `Group Policy Management` and created a new GPO “DFS User Profiles and Shares” under the “Sparkle GPO” > “Computers” OU in Group Policy Management. After creating the new OU, I then specified the Security Filtering such that the GPO would only apply to “W1” and “W2”.
 
-(screenshot showing me creating a new GPO and applying the GPO to Domain Users and both W01 and W02)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/ae43ec8d-554d-4a9a-8fd6-b101c28cb909)
+> ^^ Screenshot showing me creating a new GPO and applying the GPO to Domain Users and both W01 and W02
+
+From here, I then edited the new "DFS User Profiles and Home Directories" GPO so that the Workstations would use Roaming Profiles for users who log onto the system. These settings can be found under `Computer Configuration` > `Administrative Templates` > `System` > `User Profiles`. 
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/7d375d48-4888-4e81-972e-16b14e312d42)
+
+* To ensure that Roaming Profiles can be loaded onto each workstation, I `disabled` the `Only allow local user profiles` setting.
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/b1411128-f795-46c8-a599-317a885bd3df)
+
+* To set the location of the Roaming User Profiles, I `enabled` the setting for `Set roaming profile path for all users logging onto this computer` and specified the Roaming Profiles to be stored at `\\sparkle.local\sparkle-share\User-Profiles\%USERNAME%` ("%USERNAME%" is used to indicate any user who logs into W01 or W02).
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/c8cd7a30-4e60-499b-af54-33041aafa17b)
+
+* To set the location of the User Home Folder, I `enabled` the setting for `Set user home folder` and specified its location to be `\\sparkle.local\sparkle-share\Home-Directories` (mounted to the S: Drive).
+
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/199d89d1-1637-4240-8a40-af2b953501d2)
+
+## Applying and testing
 
 
 
