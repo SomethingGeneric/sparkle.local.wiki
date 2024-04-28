@@ -2,7 +2,9 @@
 
 > Prerequisite: Make sure that you configured the necessary OUs in ADUC so that we can apply our GPO settings to the following systems (**place all computers into the OU we want to manage, ex. W1 + W2 is placed in an OU named "Computers") 
 
-In order to configure Remote Desktop on W01 and W02, we will first have to go to Server Manager > Tools > and select Group Policy Management. In Group Policy Management, I then created a new GPO called "WKS Remote Desktop" under the "Computers GPO", which contained the Workstation Computers I wanted the GPO to apply. From here, I configured the security filtering to apply to the necessary groups, users, and computers.
+* In order to configure Remote Desktop on W01 and W02, we will first have to go to Server Manager > Tools > and select Group Policy Management. 
+* In Group Policy Management, I then created a new GPO called "WKS Remote Desktop" under the "Computers GPO", which contained the Workstation Computers I wanted the GPO to apply. 
+* From here, I configured the security filtering to apply to the necessary groups, users, and computers.
 
 (Screenshot of Group Policy Management being used to show the new Remote Desktop GPO created under the Computer OU)
 
