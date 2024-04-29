@@ -28,5 +28,6 @@
 
 
 ## Current Environment Network Diagram
-![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/34abef29-28ab-4413-a894-639be7911798)
+![image](https://github.com/SomethingGeneric/sparkle.local/assets/113321364/be4d2fce-50d0-410a-8b73-6e359d28e609)
+
 
